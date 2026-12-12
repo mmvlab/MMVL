@@ -25,6 +25,24 @@
 var publications = [
   {
     year: "2026",
+    date: "2026-12-10",  // arXiv v1
+    badge: "Preprint",
+    type: "Conference",
+    topics: ["Computer Vision", "Continual Learning"],
+    title: "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    authors: "Soham Lahiri, Bikash Santra",
+    // No `rank`: CVPR is CORE A*, but this is submitted, not accepted, and the
+    // badge states the venue a paper appeared in. Add rank: "A*" if it is accepted.
+    venue: "arXiv:2612.17312 [cs.CV], December 2026. [Submitted to CVPR 2027]",
+    links: {
+      arxiv: "https://arxiv.org/abs/2612.17312",
+      pdf: "https://arxiv.org/pdf/2612.17312"
+    }
+  },
+
+
+  {
+    year: "2026",
     date: "2026-07-01",  // ACL 2026, July, San Diego
     badge: "Accepted",
     rank: "A*",
