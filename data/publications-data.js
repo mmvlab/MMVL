@@ -37,7 +37,8 @@ var publications = [
     links: {
       arxiv: "https://arxiv.org/abs/2612.17569",
       pdf: "https://arxiv.org/pdf/2612.17569"
-    },
+    }
+},
   
   {
     year: "2026",
