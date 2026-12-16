@@ -23,12 +23,28 @@
 //   links: { pdf: "...", poster: "./assets/images/posters/papers/my-poster.jpg" }
 
 var publications = [
-  {
+{
     year: "2026",
     date: "2026-12-10",  // arXiv v1
     badge: "Submitted",
     type: "Conference",
     topics: ["Computer Vision", "Continual Learning"],
+    title: "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+    authors: "Ripu Daman Singh Bankawat, Bikash Santra",
+    // No `rank`: CVPR is CORE A*, but this is submitted, not accepted, and the
+    // badge states the venue a paper appeared in. Add rank: "A*" if it is accepted.
+    venue: "December 2026. [Submitted to CVPR 2027]",
+    links: {
+      arxiv: "https://arxiv.org/abs/2612.17569",
+      pdf: "https://arxiv.org/pdf/2612.17569"
+    },
+  
+  {
+    year: "2026",
+    date: "2026-12-10",  // arXiv v1
+    badge: "Submitted",
+    type: "Conference",
+    topics: ["Computer Vision", "Federated Learning"],
     title: "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
     authors: "Soham Lahiri, Bikash Santra",
     // No `rank`: CVPR is CORE A*, but this is submitted, not accepted, and the
