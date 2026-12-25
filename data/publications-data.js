@@ -23,6 +23,24 @@
 //   links: { pdf: "...", poster: "./assets/images/posters/papers/my-poster.jpg" }
 
 var publications = [
+
+    {
+    year: "2026",
+    date: "2026-12-16",  // arXiv v1
+    badge: "Submitted",
+    type: "Conference",
+    topics: ["Natural Language Processing", "Multimodal Learning"],
+    title: "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
+    authors: "Prajwal Vijay Kajare, Vivek Sapkal, Priyanshu Priya, Bikash Santra, Asif Ekbal",
+    // No `rank`: this is submitted to PAKDD, not accepted, and the badge states
+    // the venue a paper appeared in. Add `rank` if it is accepted.
+    venue: "December 2026. [Submitted to PAKDD 2027]",
+    links: {
+      arxiv: "https://arxiv.org/abs/2612.25920",
+      pdf: "https://arxiv.org/pdf/2612.25920"
+    }
+},
+    
 {
     year: "2026",
     date: "2026-12-10",  // arXiv v1
